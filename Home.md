@@ -1,0 +1,1 @@
+Welcome to the Shatabdi-express wiki!shatabdi express is the fastest train in India. It’s a very old engineering legacy we are carrying. .my vision is to create such platform where we all can unite and enjoy a reliably fast moving experience.It will be great feeling if huge broads joins in. 
